@@ -1,6 +1,8 @@
-# InkTake · 墨声
+# InkTake
 
 基于 ESP32‑S3 和 1.54 英寸墨水屏的 DIY 录音卡。录音保存在 microSD 卡上，录音时可以用实体按键打书签。iPhone 通过蓝牙找到录音卡，再用 Wi‑Fi 直连导入长录音，自动合并为一条 WAV。
+
+开发板购买（非触控、不带锂电池） [微雪 ESP32-S3-ePaper-1.54-EN](https://www.waveshare.net/shop/ESP32-S3-ePaper-1.54-EN.htm)
 
 | 目录 | 内容 |
 | --- | --- |
