@@ -1,0 +1,15 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.xcarchive/
+*.ipa
+*.mobileprovision
+*.p8
+*.p12
+.env
+.env.*
+
+/output/
+/firmware/release/
+/小红书笔记.md

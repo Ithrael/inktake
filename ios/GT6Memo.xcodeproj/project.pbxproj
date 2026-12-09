@@ -1,0 +1,378 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A253BEB39FCB91BDB2CA5C5 /* RecordingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 940EE625EEAB42BC09D3C94F /* RecordingStore.swift */; };
+		2A209B51601722D288A1317B /* GT6MemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 762362E81AD54D6D512DD107 /* GT6MemoApp.swift */; };
+		4E6F4DFC28963CD0EF29483F /* PhoneRecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FB48172BBB1C49D14BBE885 /* PhoneRecordingView.swift */; };
+		78A96D5C43A1AF620C98C198 /* RecordingDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 425EA7DB380170B14ED2322D /* RecordingDetail.swift */; };
+		FA7ED9E0ABC1234500000006 /* PlaybackSilence.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7ED9E0ABC1234500000005 /* PlaybackSilence.swift */; };
+		C0DEAB0A670F56B1CE68BAAB /* AnalysisAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = C549C2CF25AA505D1F80D216 /* AnalysisAPI.swift */; };
+		BC342DA044C34EC4A7432864 /* ProviderAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = B78311D97E21449FA74EDA91 /* ProviderAnalysis.swift */; };
+		A959570D0AA541CAA7C4BCD1 /* MosaicoLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = A959570D0AA541CAA7C4BCD2 /* MosaicoLibrary.swift */; };
+		A959570D0AA541CAA7C4BCD3 /* MosaicoRecordingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A959570D0AA541CAA7C4BCD4 /* MosaicoRecordingsView.swift */; };
+		BBBCCCDDDEEEFFF111000012 /* ESP32Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBBCCCDDDEEEFFF111000011 /* ESP32Library.swift */; };
+		BBBCCCDDDEEEFFF111000022 /* ESP32RecordingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBBCCCDDDEEEFFF111000021 /* ESP32RecordingsView.swift */; };
+		BBBCCCDDDEEEFFF111000032 /* ESP32Bluetooth.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBBCCCDDDEEEFFF111000031 /* ESP32Bluetooth.swift */; };
+		BBBCCCDDDEEEFFF111000072 /* ESP32StandbyCover.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBBCCCDDDEEEFFF111000071 /* ESP32StandbyCover.swift */; };
+		BBBCCCDDDEEEFFF111000042 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BBBCCCDDDEEEFFF111000041 /* Assets.xcassets */; };
+		BBBCCCDDDEEEFFF111000052 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BBBCCCDDDEEEFFF111000051 /* PrivacyInfo.xcprivacy */; };
+		FA7ED9E0ABC1234500000002 /* FeishuDelivery.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7ED9E0ABC1234500000001 /* FeishuDelivery.swift */; };
+		FA7ED9E0ABC1234500000004 /* RecordingScope.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7ED9E0ABC1234500000003 /* RecordingScope.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0A11EB5CC3F2521F04945EB1 /* GT6Memo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GT6Memo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		425EA7DB380170B14ED2322D /* RecordingDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingDetail.swift; sourceTree = "<group>"; };
+		FA7ED9E0ABC1234500000005 /* PlaybackSilence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackSilence.swift; sourceTree = "<group>"; };
+		4FB48172BBB1C49D14BBE885 /* PhoneRecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneRecordingView.swift; sourceTree = "<group>"; };
+		762362E81AD54D6D512DD107 /* GT6MemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GT6MemoApp.swift; sourceTree = "<group>"; };
+		7CC9DE70FD2059505DBB5469 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		940EE625EEAB42BC09D3C94F /* RecordingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingStore.swift; sourceTree = "<group>"; };
+		C549C2CF25AA505D1F80D216 /* AnalysisAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisAPI.swift; sourceTree = "<group>"; };
+		B78311D97E21449FA74EDA91 /* ProviderAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderAnalysis.swift; sourceTree = "<group>"; };
+		A959570D0AA541CAA7C4BCD2 /* MosaicoLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MosaicoLibrary.swift; sourceTree = "<group>"; };
+		A959570D0AA541CAA7C4BCD4 /* MosaicoRecordingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MosaicoRecordingsView.swift; sourceTree = "<group>"; };
+		BBBCCCDDDEEEFFF111000011 /* ESP32Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ESP32Library.swift; sourceTree = "<group>"; };
+		BBBCCCDDDEEEFFF111000021 /* ESP32RecordingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ESP32RecordingsView.swift; sourceTree = "<group>"; };
+		BBBCCCDDDEEEFFF111000031 /* ESP32Bluetooth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ESP32Bluetooth.swift; sourceTree = "<group>"; };
+		BBBCCCDDDEEEFFF111000071 /* ESP32StandbyCover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ESP32StandbyCover.swift; sourceTree = "<group>"; };
+		BBBCCCDDDEEEFFF111000041 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BBBCCCDDDEEEFFF111000051 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		FA7ED9E0ABC1234500000001 /* FeishuDelivery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeishuDelivery.swift; sourceTree = "<group>"; };
+		FA7ED9E0ABC1234500000003 /* RecordingScope.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingScope.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1BB8ADCF6EB0BD8289981E5F /* GT6Memo */ = {
+			isa = PBXGroup;
+			children = (
+				C549C2CF25AA505D1F80D216 /* AnalysisAPI.swift */,
+				FA7ED9E0ABC1234500000001 /* FeishuDelivery.swift */,
+			FA7ED9E0ABC1234500000003 /* RecordingScope.swift */,
+			B78311D97E21449FA74EDA91 /* ProviderAnalysis.swift */,
+				A959570D0AA541CAA7C4BCD2 /* MosaicoLibrary.swift */,
+				A959570D0AA541CAA7C4BCD4 /* MosaicoRecordingsView.swift */,
+				BBBCCCDDDEEEFFF111000031 /* ESP32Bluetooth.swift */,
+				BBBCCCDDDEEEFFF111000071 /* ESP32StandbyCover.swift */,
+				BBBCCCDDDEEEFFF111000021 /* ESP32RecordingsView.swift */,
+				BBBCCCDDDEEEFFF111000011 /* ESP32Library.swift */,
+				762362E81AD54D6D512DD107 /* GT6MemoApp.swift */,
+				7CC9DE70FD2059505DBB5469 /* Info.plist */,
+				BBBCCCDDDEEEFFF111000041 /* Assets.xcassets */,
+				BBBCCCDDDEEEFFF111000051 /* PrivacyInfo.xcprivacy */,
+				4FB48172BBB1C49D14BBE885 /* PhoneRecordingView.swift */,
+				425EA7DB380170B14ED2322D /* RecordingDetail.swift */,
+				FA7ED9E0ABC1234500000005 /* PlaybackSilence.swift */,
+				940EE625EEAB42BC09D3C94F /* RecordingStore.swift */,
+			);
+			path = GT6Memo;
+			sourceTree = "<group>";
+		};
+		28534F095D21E85A9E9BD947 = {
+			isa = PBXGroup;
+			children = (
+				1BB8ADCF6EB0BD8289981E5F /* GT6Memo */,
+				E044BE019A88A7378251909F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E044BE019A88A7378251909F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0A11EB5CC3F2521F04945EB1 /* GT6Memo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C716B020525415098B8AA20B /* GT6Memo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0AAC5694F90C9E74EED67AE4 /* Build configuration list for PBXNativeTarget "GT6Memo" */;
+			buildPhases = (
+				17AE2B3935155C1C1740C40D /* Sources */,
+				BBBCCCDDDEEEFFF111000061 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GT6Memo;
+			packageProductDependencies = (
+			);
+			productName = GT6Memo;
+			productReference = 0A11EB5CC3F2521F04945EB1 /* GT6Memo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		804625878D5C8CC10B42277B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				C716B020525415098B8AA20B = {
+					SystemCapabilities = {
+						com.apple.HotspotConfiguration = { enabled = 1; };
+					};
+				};
+				};
+			};
+			buildConfigurationList = DA3B9E95E3016D9179560AC4 /* Build configuration list for PBXProject "GT6Memo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 28534F095D21E85A9E9BD947;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E044BE019A88A7378251909F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C716B020525415098B8AA20B /* GT6Memo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BBBCCCDDDEEEFFF111000061 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBBCCCDDDEEEFFF111000042 /* Assets.xcassets in Resources */,
+				BBBCCCDDDEEEFFF111000052 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		17AE2B3935155C1C1740C40D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0DEAB0A670F56B1CE68BAAB /* AnalysisAPI.swift in Sources */,
+				FA7ED9E0ABC1234500000002 /* FeishuDelivery.swift in Sources */,
+				FA7ED9E0ABC1234500000004 /* RecordingScope.swift in Sources */,
+				BC342DA044C34EC4A7432864 /* ProviderAnalysis.swift in Sources */,
+				A959570D0AA541CAA7C4BCD1 /* MosaicoLibrary.swift in Sources */,
+				A959570D0AA541CAA7C4BCD3 /* MosaicoRecordingsView.swift in Sources */,
+				BBBCCCDDDEEEFFF111000032 /* ESP32Bluetooth.swift in Sources */,
+				BBBCCCDDDEEEFFF111000072 /* ESP32StandbyCover.swift in Sources */,
+				BBBCCCDDDEEEFFF111000022 /* ESP32RecordingsView.swift in Sources */,
+				BBBCCCDDDEEEFFF111000012 /* ESP32Library.swift in Sources */,
+				2A209B51601722D288A1317B /* GT6MemoApp.swift in Sources */,
+				4E6F4DFC28963CD0EF29483F /* PhoneRecordingView.swift in Sources */,
+				78A96D5C43A1AF620C98C198 /* RecordingDetail.swift in Sources */,
+				FA7ED9E0ABC1234500000006 /* PlaybackSilence.swift in Sources */,
+				1A253BEB39FCB91BDB2CA5C5 /* RecordingStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		110A5666B6A03143DFAC6D7E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GT6Memo/GT6Memo.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 30;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GT6Memo/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "AI 录音";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "通过本地网络连接录音设备和你配置的分析服务。";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.4.9;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ithrael.gt6memo;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		25CC130DFE66E31460E2A0D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GT6Memo/GT6Memo.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 30;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GT6Memo/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "AI 录音";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "通过本地网络连接录音设备和你配置的分析服务。";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.4.9;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ithrael.gt6memo;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		63BD979D59003B1891D184D3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9836DD7EFEB94C67E1E8E8FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0AAC5694F90C9E74EED67AE4 /* Build configuration list for PBXNativeTarget "GT6Memo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25CC130DFE66E31460E2A0D1 /* Debug */,
+				110A5666B6A03143DFAC6D7E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DA3B9E95E3016D9179560AC4 /* Build configuration list for PBXProject "GT6Memo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				63BD979D59003B1891D184D3 /* Debug */,
+				9836DD7EFEB94C67E1E8E8FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 804625878D5C8CC10B42277B /* Project object */;
+}
